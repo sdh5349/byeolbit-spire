@@ -3,7 +3,7 @@
 > 16비트 픽셀아트 영웅 소환 + 100층 던전 등반 반자동 실시간 RPG (한국어 · PC/웹)
 
 - **웹에서 바로 플레이**: https://sdh5349.github.io/byeolbit-spire/
-- **데스크톱 다운로드 (Windows / macOS / Linux)**: [Releases v1.0.0](https://github.com/sdh5349/byeolbit-spire/releases/tag/v1.0.0)
+- **데스크톱 다운로드 (Windows / macOS / Linux)**: [Releases v1.1.0](https://github.com/sdh5349/byeolbit-spire/releases/tag/v1.1.0)
 
 ## 주요 특징
 - **45명의 고유 영웅 & 중복 없는 소환**: 6개 클래스(수호·전사·궁수·마도·치유·지원), 1★~5★ 등급, 실시간 확률 공개 및 30회 천장. 모든 재화는 게임 내 플레이로만 획득(유료 결제 없음).
